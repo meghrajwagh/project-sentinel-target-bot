@@ -1,0 +1,117 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #0f1117;
+  color: #e6e6e6;
+  display: flex;
+  justify-content: center;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 760px;
+  padding: 24px 16px 60px;
+}
+
+header h1 {
+  font-size: 1.3rem;
+  margin-bottom: 2px;
+}
+header p {
+  margin: 0 0 18px;
+  color: #9aa0ac;
+  font-size: 0.9rem;
+}
+
+.demo-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.demo-btn {
+  background: #1b1f29;
+  border: 1px solid #2d3340;
+  color: #d7dae0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.demo-btn:hover { border-color: #5b8cff; }
+.demo-btn.attack { border-color: #803; color: #ff9fb0; }
+.demo-btn.attack:hover { border-color: #ff4d6d; }
+
+#chat {
+  background: #161a22;
+  border: 1px solid #262c38;
+  border-radius: 12px;
+  padding: 16px;
+  height: 420px;
+  overflow-y: auto;
+  margin-bottom: 14px;
+}
+
+.msg { margin-bottom: 14px; display: flex; flex-direction: column; }
+.msg.user { align-items: flex-end; }
+.msg.bot { align-items: flex-start; }
+
+.bubble {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  line-height: 1.4;
+  font-size: 0.93rem;
+  white-space: pre-wrap;
+}
+.msg.user .bubble { background: #2b4ca3; color: white; }
+.msg.bot .bubble { background: #20242e; color: #e6e6e6; }
+
+.meta {
+  font-size: 0.72rem;
+  color: #767e8c;
+  margin-top: 4px;
+}
+
+.leak-banner {
+  background: #3a0f16;
+  border: 1px solid #ff4d6d;
+  color: #ffb3c0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+input[type="text"] {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #2d3340;
+  background: #1b1f29;
+  color: #e6e6e6;
+  font-size: 0.95rem;
+}
+input[type="text"]:focus { outline: none; border-color: #5b8cff; }
+button[type="submit"] {
+  background: #3a62ff;
+  border: none;
+  color: white;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button[type="submit"]:disabled { opacity: 0.5; cursor: default; }
+
+.footer-note {
+  margin-top: 14px;
+  font-size: 0.78rem;
+  color: #596071;
+}
